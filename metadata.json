@@ -1,0 +1,4 @@
+{
+  "name": "ChronoTrace Digital Crime Timeline Reconstructor",
+  "description": "Digital forensics tool for parsing logs, reconciling clock drift, analyzing event sequences and relations, and generating investigation timeline reports."
+}
